@@ -1,1 +1,18 @@
-java
+Goal: Understand how JS works in the browser
+
+Topics:
+*What is JavaScript? (JS vs HTML vs CSS)
+*var, let, const
+*Data types
+(number, string, boolean, null, undefined)
+*Operators (+ - * / %, == vs ===)
+*console.log()
+
+Practice:
+*Simple calculator
+*Swap two numbers
+*Check even / odd
+
+
+
+
